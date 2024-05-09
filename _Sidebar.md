@@ -1,4 +1,5 @@
 # Home
-- 페이지1
-- 페이지2
-- 페이지3
+<details>
+<summary>토글 1</summary>
+토글 내용
+</detalis>
